@@ -83,6 +83,10 @@ Arquiteto de automações e desenvolvedor full stack. Transformo processos manua
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neovim/neovim-original.svg" width="44" alt="Neovim" title="Neovim" />
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/archlinux/archlinux-original.svg" width="44" alt="Arch Linux" title="Arch Linux" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="44" alt="VS Code" title="VS Code" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="44" alt="Bash" title="Bash" />
   <br/><br/>
 </details>
 
@@ -116,20 +120,39 @@ Arquiteto de automações e desenvolvedor full stack. Transformo processos manua
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rbrosco&layout=compact&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9&langs_count=8" alt="Linguagens mais usadas" />
-  <img height="170" src="https://github-profile-trophy.vercel.app/?username=rbrosco&theme=algolia&no-frame=true&no-bg=true&column=4&margin-w=8&margin-h=8" alt="Conquistas do GitHub" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/pin/?username=rbrosco&repo=obsidian-vault&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9&icon_color=67E8F9" alt="Projeto Obsidian Vault" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rbrosco&bg_color=00000000&color=67E8F9&line=0891B2&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Gráfico de atividade" />
+  <img src="https://ghchart.rshah.org/0891B2/rbrosco" width="100%" alt="Histórico anual de contribuições no GitHub" />
 </div>
 
-## Projetos
+## Linha do tempo
 
-Conheça meus repositórios públicos e os projetos que venho desenvolvendo.
+```mermaid
+%%{init: {'theme':'dark', 'themeVariables': {'primaryColor':'#0891B2','primaryTextColor':'#FFFFFF','lineColor':'#67E8F9'}}}%%
+timeline
+    title Jornada do Rogger
+    Ontem      : Web Developer : PHP · Laravel · jQuery
+    Hoje       : Full Stack + Automação : Next.js · n8n · IA · Linux
+    Amanhã     : Agentes autônomos : LLMs · MCP · Infraestrutura
+```
+
+## Projetos em destaque
+
+<div align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=rbrosco&repo=broscotech&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9&icon_color=67E8F9" alt="Projeto BroscoTech" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=rbrosco&repo=agent-mission-control&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9&icon_color=67E8F9" alt="Projeto Agent Mission Control" />
+</div>
+
+<div align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=rbrosco&repo=easytask&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9&icon_color=67E8F9" alt="Projeto EasyTask" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=rbrosco&repo=hermes-rag&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9&icon_color=67E8F9" alt="Projeto Hermes RAG" />
+</div>
 
 <div align="center">
 
-[![Ver repositórios](https://img.shields.io/badge/Ver_reposit%C3%B3rios-09090B?style=for-the-badge&logo=github&logoColor=67E8F9)](https://github.com/rbrosco?tab=repositories)
+[![Ver repositórios](https://img.shields.io/badge/Ver_todos_os_reposit%C3%B3rios-09090B?style=for-the-badge&logo=github&logoColor=67E8F9)](https://github.com/rbrosco?tab=repositories)
 
 </div>
 
