@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
   <title id="title">Rogger Brosco</title>
-  <desc id="desc">Software Engineer focado em Rust, Tauri, inteligência artificial e automação.</desc>
+  <desc id="desc">Rogger Brosco, Software Engineer e desenvolvedor full stack.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#090d18"/>
