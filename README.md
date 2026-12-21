@@ -1,13 +1,15 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&text=Rogger%20Brosco&fontSize=64&fontColor=FFFFFF&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Rust%20%26%20Tauri%20%E2%80%A2%20IA%20%26%20Automa%C3%A7%C3%B5es&descSize=18&descAlignY=58&descColor=67E8F9&color=0:09090B,45:0C4A6E,100:0891B2" width="100%" alt="Rogger Brosco" />
+  <h1>Rogger Brosco</h1>
+  <p><strong>Software Engineer</strong> · Rust & Tauri · IA & Automações</p>
 </div>
 
 <div align="center">
 
-[![YouTube](https://img.shields.io/badge/YouTube-Roggerando-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Roggerando)
-[![Instagram](https://img.shields.io/badge/Instagram-roggerando-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/roggerando/)
-[![Followers](https://img.shields.io/github/followers/rbrosco?style=for-the-badge&color=0891B2&labelColor=18181B&logo=github&logoColor=67E8F9&label=Seguidores)](https://github.com/rbrosco?tab=followers)
-[![Profile Views](https://komarev.com/ghpvc/?username=rbrosco&style=for-the-badge&color=0891B2&label=Visitas&labelColor=18181B)](https://github.com/rbrosco)
+[![YouTube](https://img.shields.io/badge/YouTube-Roggerando-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@Roggerando)
+[![Instagram](https://img.shields.io/badge/Instagram-roggerando-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/roggerando/)
+
+[![Followers](https://img.shields.io/github/followers/rbrosco?style=flat-square&color=0891B2&labelColor=18181B&logo=github&logoColor=67E8F9&label=Seguidores)](https://github.com/rbrosco?tab=followers)
+[![Profile Views](https://komarev.com/ghpvc/?username=rbrosco&style=flat-square&color=0891B2&label=Visitas&labelColor=18181B)](https://github.com/rbrosco)
 
 </div>
 
