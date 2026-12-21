@@ -23,7 +23,7 @@ Sou arquiteto de automações e desenvolvedor full stack. Trabalho da interface 
 - **Formação:** Análise e Desenvolvimento de Sistemas — UNINOVE
 - **Foco atual:** Rust, Tauri, IA local, agentes, automações e infraestrutura
 - **Desktop:** Linux, Windows e macOS · PipeWire · WASAPI · CoreAudio
-- **Sistemas:** BSD · Linux · Windows · macOS
+- **Sistemas:** Linux · Windows · BSD · macOS
 - **Objetivo:** transformar processos complexos em software rápido, confiável e útil
 
 ## Especialidades
