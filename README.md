@@ -1,24 +1,48 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Rogger%20Brosco&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Automa%C3%A7%C3%B5es%20%E2%80%A2%20IA%20%E2%80%A2%20Full%20Stack&descSize=18&descAlignY=58&descColor=67E8F9&color=0:09090B,55:0C4A6E,100:0891B2" width="100%" alt="Rogger Brosco" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&text=Rogger%20Brosco&fontSize=64&fontColor=FFFFFF&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Rust%20%26%20Tauri%20%E2%80%A2%20IA%20%26%20Automa%C3%A7%C3%B5es&descSize=18&descAlignY=58&descColor=67E8F9&color=0:09090B,45:0C4A6E,100:0891B2" width="100%" alt="Rogger Brosco" />
 </div>
 
 <div align="center">
 
-[![YouTube](https://img.shields.io/badge/YouTube-Roggerando-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@Roggerando)
-[![Instagram](https://img.shields.io/badge/Instagram-roggerando-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/roggerando/)
-[![GitHub followers](https://img.shields.io/github/followers/rbrosco?style=flat-square&color=0891B2&labelColor=18181B&label=Seguidores)](https://github.com/rbrosco?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=rbrosco&style=flat-square&color=0891B2&label=Visitas&labelColor=18181B)](https://github.com/rbrosco)
+[![YouTube](https://img.shields.io/badge/YouTube-Roggerando-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Roggerando)
+[![Instagram](https://img.shields.io/badge/Instagram-roggerando-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/roggerando/)
+[![Followers](https://img.shields.io/github/followers/rbrosco?style=for-the-badge&color=0891B2&labelColor=18181B&logo=github&logoColor=67E8F9&label=Seguidores)](https://github.com/rbrosco?tab=followers)
+[![Profile Views](https://komarev.com/ghpvc/?username=rbrosco&style=for-the-badge&color=0891B2&label=Visitas&labelColor=18181B)](https://github.com/rbrosco)
 
 </div>
 
-## Sobre
+<br/>
 
-Arquiteto de automações e desenvolvedor full stack. Transformo processos manuais em workflows confiáveis, integro IA em produtos reais e desenvolvo aplicações com foco em experiência, performance e manutenção.
+> **Software engineer criando aplicações desktop nativas, sistemas inteligentes e plataformas que eliminam trabalho manual.**
+
+## Sobre mim
+
+Sou arquiteto de automações e desenvolvedor full stack. Trabalho da interface ao sistema operacional: construo experiências web modernas, APIs e backends, aplicações desktop com Rust e Tauri, pipelines de IA, agentes autônomos e integrações de infraestrutura.
 
 - **Formação:** Análise e Desenvolvimento de Sistemas — UNINOVE
-- **Atuação:** n8n, IA/LLMs, Next.js, React, Node.js e Python
-- **Ambiente:** CachyOS · Arch Linux · Zsh · Neovim
-- **Disponibilidade:** Projetos e colaborações
+- **Foco atual:** Rust, Tauri, IA local, agentes, automações e infraestrutura
+- **Desktop:** Linux, Windows e macOS · PipeWire · WASAPI · CoreAudio
+- **Ambiente:** CachyOS · Arch Linux · Zsh · Neovim · Docker
+- **Objetivo:** transformar processos complexos em software rápido, confiável e útil
+
+## Especialidades
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🦀 Aplicações nativas</h3>
+      Rust e Tauri para software desktop multiplataforma, processamento local, monitoramento de hardware, áudio digital e ferramentas de produtividade.
+    </td>
+    <td width="33%" valign="top">
+      <h3>🤖 IA & automação</h3>
+      n8n, agentes, LLMs, RAG, Ollama, pipelines de dados e workflows que conectam sistemas e eliminam tarefas repetitivas.
+    </td>
+    <td width="33%" valign="top">
+      <h3>🌐 Desenvolvimento full stack</h3>
+      React, Next.js, TypeScript, Node.js, Python, APIs, bancos de dados, interfaces em tempo real e deploy em produção.
+    </td>
+  </tr>
+</table>
 
 ## Tecnologias
 
@@ -27,12 +51,24 @@ Arquiteto de automações e desenvolvedor full stack. Transformo processos manua
 <table>
   <tr>
     <td align="center" width="25%">
-      <strong>Automação & IA</strong><br/><br/>
+      <strong>Desktop & Sistemas</strong><br/><br/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" width="44" alt="Rust" title="Rust" />
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tauri/tauri-original.svg" width="44" alt="Tauri" title="Tauri" />
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="44" alt="Linux" title="Linux" />
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/archlinux/archlinux-original.svg" width="44" alt="Arch Linux" title="Arch Linux" />
+    </td>
+    <td align="center" width="25%">
+      <strong>IA & Automação</strong><br/><br/>
       <img src="https://avatars.githubusercontent.com/u/45487711?v=4" width="44" alt="n8n" title="n8n" />
       &nbsp;
       <img src="https://avatars.githubusercontent.com/u/14957082?v=4" width="44" alt="OpenAI" title="OpenAI" />
       &nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="44" alt="Python" title="Python" />
+      &nbsp;
+      <img src="https://cdn.simpleicons.org/rag/67E8F9" width="44" alt="RAG" title="RAG" />
     </td>
     <td align="center" width="25%">
       <strong>Frontend</strong><br/><br/>
@@ -45,22 +81,12 @@ Arquiteto de automações e desenvolvedor full stack. Transformo processos manua
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="44" alt="Tailwind CSS" title="Tailwind CSS" />
     </td>
     <td align="center" width="25%">
-      <strong>Backend</strong><br/><br/>
+      <strong>Backend & Infra</strong><br/><br/>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="44" alt="Node.js" title="Node.js" />
       &nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bun/bun-original.svg" width="44" alt="Bun" title="Bun" />
-      &nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="44" alt="Python" title="Python" />
-      &nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="44" alt="Laravel" title="Laravel" />
-    </td>
-    <td align="center" width="25%">
-      <strong>Infra & Dados</strong><br/><br/>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="44" alt="PostgreSQL" title="PostgreSQL" />
       &nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="44" alt="Docker" title="Docker" />
-      &nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="44" alt="Linux" title="Linux" />
       &nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="44" alt="Git" title="Git" />
     </td>
@@ -70,57 +96,85 @@ Arquiteto de automações e desenvolvedor full stack. Transformo processos manua
 <br/>
 
 <details>
-  <summary><b>Mais ferramentas</b></summary>
+  <summary><b>Arsenal completo</b></summary>
   <br/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" width="44" alt="Bootstrap" title="Bootstrap" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" width="44" alt="SASS" title="SASS" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg" width="44" alt="jQuery" title="jQuery" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="44" alt="PHP" title="PHP" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neovim/neovim-original.svg" width="44" alt="Neovim" title="Neovim" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/archlinux/archlinux-original.svg" width="44" alt="Arch Linux" title="Arch Linux" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="44" alt="VS Code" title="VS Code" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="44" alt="Bash" title="Bash" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="44" alt="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="44" alt="JavaScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="44" alt="PHP" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="44" alt="Laravel" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bun/bun-original.svg" width="44" alt="Bun" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" width="44" alt="Bootstrap" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" width="44" alt="SASS" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg" width="44" alt="jQuery" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neovim/neovim-original.svg" width="44" alt="Neovim" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="44" alt="VS Code" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="44" alt="Bash" />
+  <br/><br/>
+  <sub>Plus: SQL · PL/pgSQL · REST APIs · WebSockets · RAG · Ollama · LM Studio · PipeWire · Systemd · OpenRGB · CI/CD · PowerShell</sub>
   <br/><br/>
 </details>
 
 </div>
 
-## O que eu construo
+## Projetos em destaque
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3>Automação</h3>
-      Workflows no n8n para eliminar tarefas repetitivas e conectar sistemas.
+    <td width="50%" valign="top">
+      <h3>EasySound Pro</h3>
+      <b>Rust · Tauri v2 · React · DSP · RNNoise · PipeWire</b><br/><br/>
+      Console de áudio profissional com 5 entradas físicas, 8 buses, mixagem 48 kHz, supressão neural RNNoise, EQ, reverb, delay, gravador, OBS e suporte a Linux, Windows e macOS.
     </td>
-    <td width="33%" valign="top">
-      <h3>Inteligência artificial</h3>
-      Agentes, integrações com LLMs e automações orientadas a dados.
+    <td width="50%" valign="top">
+      <h3>EasyTask</h3>
+      <b>Rust · Tauri v2 · TypeScript · Linux · Hardware</b><br/><br/>
+      Suite desktop inspirada no Windows 11 Task Manager com processos, CPU, GPU, discos, rede, sensores, serviços, usuários, RGB, agendamento e radar de IA.
     </td>
-    <td width="33%" valign="top">
-      <h3>Produtos digitais</h3>
-      Aplicações full stack modernas, rápidas e fáceis de evoluir.
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Agent Mission Control</h3>
+      <b>Next.js · React · Python · APIs · WebSockets</b><br/><br/>
+      Painel de frota para agentes Hermes, com métricas, tarefas, chat, cron, documentos, status operacional e integração direta com perfis locais.
+    </td>
+    <td width="50%" valign="top">
+      <h3>EasyConnect</h3>
+      <b>TypeScript · Python · Docker · Integrações</b><br/><br/>
+      Plataforma de integração e conectividade, com arquitetura preparada para múltiplos componentes, serviços e automações.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>BroscoTech</h3>
+      <b>React · Vite · TypeScript · Tailwind CSS</b><br/><br/>
+      Website, portfólio e identidade digital do ecossistema BroscoTech, com interface moderna e foco em conversão.
+    </td>
+    <td width="50%" valign="top">
+      <h3>Obsidian Vault</h3>
+      <b>Shell · Obsidian · PARA · Knowledge Systems</b><br/><br/>
+      Segundo cérebro pessoal estruturado no método PARA, com organização de conhecimento, documentação e sistemas de produtividade.
     </td>
   </tr>
 </table>
 
+<div align="center">
+
+[![Ver EasySound](https://img.shields.io/badge/EasySound-09090B?style=for-the-badge&logo=rust&logoColor=67E8F9)](https://github.com/rbrosco/easysound)
+[![Ver EasyTask](https://img.shields.io/badge/EasyTask-09090B?style=for-the-badge&logo=rust&logoColor=67E8F9)](https://github.com/rbrosco/easytask)
+[![Ver todos](https://img.shields.io/badge/Todos_os_reposit%C3%B3rios-09090B?style=for-the-badge&logo=github&logoColor=67E8F9)](https://github.com/rbrosco?tab=repositories)
+
+</div>
+
 ## GitHub
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rbrosco&show_icons=true&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9&icon_color=67E8F9&ring_color=0891B2&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rbrosco&show_icons=true&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9&icon_color=67E8F9&ring_color=0891B2&include_all_commits=true&count_private=true&rank_icon=github" alt="Estatísticas do GitHub" />
   <img height="170" src="https://streak-stats.demolab.com?user=rbrosco&theme=transparent&hide_border=true&ring=67E8F9&fire=67E8F9&currStreakLabel=67E8F9&sideLabels=C9D1D9&dates=71717A" alt="Sequência de contribuições" />
 </div>
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rbrosco&layout=compact&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9&langs_count=8" alt="Linguagens mais usadas" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/pin/?username=rbrosco&repo=obsidian-vault&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9&icon_color=67E8F9" alt="Projeto Obsidian Vault" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rbrosco&layout=compact&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9&langs_count=10" alt="Linguagens mais usadas" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/pin/?username=rbrosco&repo=easysound&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9&icon_color=67E8F9" alt="Projeto EasySound" />
 </div>
 
 <div align="center">
@@ -132,33 +186,17 @@ Arquiteto de automações e desenvolvedor full stack. Transformo processos manua
 ```mermaid
 %%{init: {'theme':'dark', 'themeVariables': {'primaryColor':'#0891B2','primaryTextColor':'#FFFFFF','lineColor':'#67E8F9'}}}%%
 timeline
-    title Jornada do Rogger
-    Ontem      : Web Developer : PHP · Laravel · jQuery
-    Hoje       : Full Stack + Automação : Next.js · n8n · IA · Linux
-    Amanhã     : Agentes autônomos : LLMs · MCP · Infraestrutura
+    title Evolução técnica
+    Web & PHP : Laravel · jQuery · JavaScript · WordPress
+    Full Stack : React · Next.js · Node.js · Python · PostgreSQL
+    Automação & IA : n8n · LLMs · RAG · Ollama · Agentes
+    Infra & Desktop : Rust · Tauri · Docker · Linux · PipeWire
+    Agora : Software nativo · DSP · IA local · Sistemas multicomponente
 ```
-
-## Projetos em destaque
-
-<div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=rbrosco&repo=broscotech&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9&icon_color=67E8F9" alt="Projeto BroscoTech" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=rbrosco&repo=agent-mission-control&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9&icon_color=67E8F9" alt="Projeto Agent Mission Control" />
-</div>
-
-<div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=rbrosco&repo=easytask&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9&icon_color=67E8F9" alt="Projeto EasyTask" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=rbrosco&repo=hermes-rag&theme=transparent&hide_border=true&title_color=67E8F9&text_color=C9D1D9&icon_color=67E8F9" alt="Projeto Hermes RAG" />
-</div>
-
-<div align="center">
-
-[![Ver repositórios](https://img.shields.io/badge/Ver_todos_os_reposit%C3%B3rios-09090B?style=for-the-badge&logo=github&logoColor=67E8F9)](https://github.com/rbrosco?tab=repositories)
-
-</div>
 
 ## Contato
 
-Tem um processo manual consumindo tempo? **Vamos conversar.**
+Tem uma operação complexa, um processo manual ou uma ideia que precisa virar software? **Vamos conversar.**
 
 <div align="center">
 
