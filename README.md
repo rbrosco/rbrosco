@@ -68,7 +68,7 @@ Sou arquiteto de automações e desenvolvedor full stack. Trabalho da interface 
       &nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="44" alt="Python" title="Python" />
       &nbsp;
-      <img src="https://cdn.simpleicons.org/rag/67E8F9" width="44" alt="RAG" title="RAG" />
+      <span title="RAG (Retrieval-Augmented Generation)">RAG</span>
     </td>
     <td align="center" width="25%">
       <strong>Frontend</strong><br/><br/>
