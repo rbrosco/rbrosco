@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Rogger Brosco</title>
+  <desc id="desc">Software Engineer focado em Rust, Tauri, inteligência artificial e automação.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090d18"/>
+      <stop offset="0.58" stop-color="#101b2c"/>
+      <stop offset="1" stop-color="#092a3b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.55" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1000 130) rotate(90) scale(230 300)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0891b2" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#0891b2" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#9bdcf2" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#glow)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#grid)"/>
+  <path d="M0 0h1200v5H0z" fill="url(#accent)"/>
+  <circle cx="1010" cy="166" r="128" fill="none" stroke="#67e8f9" stroke-opacity=".14" stroke-width="1.5"/>
+  <circle cx="1010" cy="166" r="96" fill="none" stroke="#67e8f9" stroke-opacity=".2" stroke-width="1.5" stroke-dasharray="3 9"/>
+  <circle cx="1010" cy="166" r="62" fill="#0c2232" fill-opacity=".85" stroke="url(#accent)" stroke-opacity=".7" stroke-width="2"/>
+  <text x="1010" y="184" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="44" font-weight="700" fill="url(#accent)">&lt;/&gt;</text>
+  <circle cx="916" cy="91" r="5" fill="#67e8f9"/>
+  <circle cx="1117" cy="228" r="4" fill="#818cf8"/>
+  <text x="76" y="94" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700" letter-spacing="4" fill="#67e8f9">SOFTWARE ENGINEER  /  FULL STACK</text>
+  <text x="72" y="164" font-family="Inter, Segoe UI, sans-serif" font-size="58" font-weight="750" letter-spacing="-1.5" fill="#f8fafc">Rogger Brosco</text>
+  <text x="76" y="207" font-family="Inter, Segoe UI, sans-serif" font-size="19" fill="#b7c6d8">Rust &amp; Tauri  ·  IA &amp; Agentes  ·  Automações</text>
+  <path d="M76 250h1048" stroke="#d7f4ff" stroke-opacity=".14"/>
+  <rect x="76" y="271" width="79" height="30" rx="15" fill="#112b3d" stroke="#22d3ee" stroke-opacity=".38"/>
+  <text x="115.5" y="291" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4" fill="#a5f3fc">RUST</text>
+  <rect x="166" y="271" width="91" height="30" rx="15" fill="#112b3d" stroke="#38bdf8" stroke-opacity=".38"/>
+  <text x="211.5" y="291" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4" fill="#bae6fd">TAURI</text>
+  <rect x="268" y="271" width="112" height="30" rx="15" fill="#112b3d" stroke="#818cf8" stroke-opacity=".38"/>
+  <text x="324" y="291" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4" fill="#c7d2fe">AI SYSTEMS</text>
+</svg>
