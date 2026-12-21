@@ -94,6 +94,21 @@ Sou arquiteto de automações e desenvolvedor full stack. Trabalho da interface 
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td align="center">
+      <strong>PHP & Distribuições Linux</strong><br/><br/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="48" alt="PHP" title="PHP" />
+      &nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/debian/debian-original.svg" width="48" alt="Debian" title="Debian" />
+      &nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fedora/fedora-original.svg" width="48" alt="Fedora" title="Fedora" />
+      &nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redhat/redhat-original.svg" width="48" alt="Red Hat" title="Red Hat" />
+    </td>
+  </tr>
+</table>
+
 <br/>
 
 <details>
