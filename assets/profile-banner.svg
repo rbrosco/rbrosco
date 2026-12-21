@@ -32,12 +32,6 @@
   <circle cx="1117" cy="228" r="4" fill="#818cf8"/>
   <text x="76" y="94" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700" letter-spacing="4" fill="#67e8f9">SOFTWARE ENGINEER  /  FULL STACK</text>
   <text x="72" y="164" font-family="Inter, Segoe UI, sans-serif" font-size="58" font-weight="750" letter-spacing="-1.5" fill="#f8fafc">Rogger Brosco</text>
-  <text x="76" y="207" font-family="Inter, Segoe UI, sans-serif" font-size="19" fill="#b7c6d8">Rust &amp; Tauri  ·  IA &amp; Agentes  ·  Automações</text>
-  <path d="M76 250h1048" stroke="#d7f4ff" stroke-opacity=".14"/>
-  <rect x="76" y="271" width="79" height="30" rx="15" fill="#112b3d" stroke="#22d3ee" stroke-opacity=".38"/>
-  <text x="115.5" y="291" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4" fill="#a5f3fc">RUST</text>
-  <rect x="166" y="271" width="91" height="30" rx="15" fill="#112b3d" stroke="#38bdf8" stroke-opacity=".38"/>
-  <text x="211.5" y="291" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4" fill="#bae6fd">TAURI</text>
-  <rect x="268" y="271" width="112" height="30" rx="15" fill="#112b3d" stroke="#818cf8" stroke-opacity=".38"/>
-  <text x="324" y="291" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4" fill="#c7d2fe">AI SYSTEMS</text>
+  <text x="76" y="207" font-family="Inter, Segoe UI, sans-serif" font-size="19" fill="#b7c6d8">Desenvolvimento de software para resolver problemas reais</text>
+
 </svg>
