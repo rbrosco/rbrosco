@@ -92,11 +92,8 @@ Sou arquiteto de automações e desenvolvedor full stack. Trabalho da interface 
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="44" alt="Git" title="Git" />
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
-    <td align="center">
+    <td align="center" colspan="4">
       <strong>PHP & Distribuições Linux</strong><br/><br/>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="48" alt="PHP" title="PHP" />
       &nbsp;&nbsp;
