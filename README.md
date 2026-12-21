@@ -80,7 +80,7 @@ Conheça meus repositórios públicos e os projetos que venho desenvolvendo.
 
 <div align="center">
 
-[![Ver repositórios](https://img.shields.shields.io/badge/Ver_reposit%C3%B3rios-09090B?style=for-the-badge&logo=github&logoColor=67E8F9)](https://github.com/rbrosco?tab=repositories)
+[![Ver repositórios](https://img.shields.io/badge/Ver_reposit%C3%B3rios-09090B?style=for-the-badge&logo=github&logoColor=67E8F9)](https://github.com/rbrosco?tab=repositories)
 
 </div>
 
