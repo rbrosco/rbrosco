@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Rogger Brosco — Software Engineer focado em Rust, Tauri, IA e automação" />
+  <img src="assets/profile-banner.svg" width="100%" alt="Rogger Brosco — Software Engineer e desenvolvedor full stack" />
 </div>
 
 <div align="center">
